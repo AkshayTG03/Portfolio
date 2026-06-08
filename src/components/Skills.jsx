@@ -23,7 +23,7 @@ function Skills() {
       <p className="section-title">What I Work With</p>
       <h2 className="section-heading">Skills</h2>
 
-      <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '2rem' }}>
+      <div className="two-col" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '2rem' }}>
         {skillGroups.map(group => (
           <div key={group.category} style={{
             padding: '1.75rem',

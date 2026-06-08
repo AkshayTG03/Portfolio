@@ -6,7 +6,7 @@ function About() {
       <p className="section-title">Who I Am</p>
       <h2 className="section-heading">About Me</h2>
 
-      <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '4rem' }}>
+      <div className="two-col" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '4rem' }}>
         <div>
           <p style={{ color: 'var(--grey)', lineHeight: 1.9, marginBottom: '1.5rem' }}>
             I'm a software developer currently pursuing my Master's in Information Technology 
