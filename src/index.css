@@ -266,6 +266,28 @@ section {
   font-style: italic;
 }
 
+.case-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+
+.case-gallery .case-figure {
+  margin: 0;
+}
+
+.case-gallery img {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .case-gallery {
+    grid-template-columns: 1fr;
+  }
+}
+
 .case-since {
   font-size: 0.7rem;
   font-weight: 700;

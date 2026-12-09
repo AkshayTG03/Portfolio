@@ -4,7 +4,7 @@ const projects = [
     tech: ['C#', '.NET', 'Godot 4', 'xUnit'],
     description: 'A 2D top-down driving game built on a realistic traffic simulation. Cars follow and change lanes the way real drivers do, at real sizes in metres, and a run with the same seed plays out exactly the same every time. You earn licences and work up from deliveries to taxis, buses and trucks across a large world of fictional Australian cities that loads as you drive. Built for Mac, Windows and phones.',
     highlights: ['Realistic traffic simulation', 'Game logic kept separate from Godot', 'Built with AI agents'],
-    image: { src: '/images/wheel-ways-junction.webp', alt: 'Wheel Ways: a busy junction with traffic signals, cars and a bus', width: 1280, height: 720 },
+    image: { src: '/images/wheel-ways-driving.webp', alt: 'Wheel Ways driving screen: a delivery run on Highfield Road in Port James, with traffic, the speed limit, a job prompt and the sat-nav minimap', width: 1600, height: 900 },
     caseStudy: '/wheel-ways/',
     private: true
   },

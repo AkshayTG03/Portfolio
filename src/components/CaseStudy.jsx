@@ -5,6 +5,27 @@ const stats = [
   { value: '89', label: 'Before-and-after sheets approved' }
 ]
 
+const gallery = [
+  {
+    src: '/images/wheel-ways-bus.webp',
+    alt: 'A bus at a stop with the full driving screen: the run and passengers waiting, money and clock, speed and limit, sat-nav',
+    width: 1200, height: 675,
+    caption: 'A bus at a stop: who’s waiting, the clock and money, and the sat-nav’s next turn.'
+  },
+  {
+    src: '/images/wheel-ways-suburb.webp',
+    alt: 'A suburban street in Seaview with houses, gardens, pools and big shady trees',
+    width: 1200, height: 675,
+    caption: 'A street in Seaview: varied houses, pools and big shady gums.'
+  },
+  {
+    src: '/images/wheel-ways-night.webp',
+    alt: 'A city street at night lit by street lamps, with a zebra crossing and lane arrows',
+    width: 1200, height: 675,
+    caption: 'The city centre at night, under street lamps.'
+  }
+]
+
 const roundSteps = [
   { title: 'Brief', body: 'The lead Claude Code session writes a brief for the round: what to change, why, and how it will be checked.' },
   { title: 'Build', body: 'It starts a separate session for the round. That session builds the change and runs the tests.' },
@@ -60,12 +81,12 @@ function CaseStudy() {
       <section>
         <figure className="case-figure">
           <img
-            src="/images/wheel-ways-junction.webp"
-            alt="Wheel Ways: a busy junction with traffic signals, cars and a bus"
-            width="1280"
-            height="720"
+            src="/images/wheel-ways-city.webp"
+            alt="Port James city centre from above: blocks of shops and offices, car parks and busy streets"
+            width="1600"
+            height="900"
           />
-          <figcaption>A signalised junction. Cars follow, change lanes and stop at signals, at real sizes in metres.</figcaption>
+          <figcaption>Port James city centre: offices and shops, car parks and traffic on every street, all at true size. Version 0.15.0, 4 December.</figcaption>
         </figure>
 
         <h2 style={h2}>By the numbers <span className="case-since">since 17 Oct 2026</span></h2>
@@ -75,6 +96,15 @@ function CaseStudy() {
               <p className="case-stat-value">{s.value}</p>
               <p className="case-stat-label">{s.label}</p>
             </div>
+          ))}
+        </div>
+
+        <div className="case-gallery">
+          {gallery.map(g => (
+            <figure key={g.src} className="case-figure">
+              <img src={g.src} alt={g.alt} width={g.width} height={g.height} loading="lazy" decoding="async" />
+              <figcaption>{g.caption}</figcaption>
+            </figure>
           ))}
         </div>
       </section>
