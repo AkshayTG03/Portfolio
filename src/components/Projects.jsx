@@ -25,9 +25,9 @@ function Projects() {
       <p className="section-title">What I've Built</p>
       <h2 className="section-heading">Projects</h2>
 
-      <div className="two-col" style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
+      <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
         {projects.map((project, i) => (
-          <div key={project.title} style={{
+          <div key={project.title} className="two-col" style={{
             padding: '2rem',
             backgroundColor: 'var(--card)',
             border: '1px solid var(--border)',

@@ -1,16 +1,33 @@
-# React + Vite
+# Akshay Rajasekaran — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio site: a one-page overview of who I am, my skills, the projects I've built, and a contact form.
 
-Currently, two official plugins are available:
+**Live:** https://akshay-rajasekaran.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Stack
 
-## React Compiler
+- React 19 + Vite 8
+- Plain CSS (variables in `src/index.css`) and inline styles, Montserrat font
+- Contact form via [Formspree](https://formspree.io/)
+- Deployed on Vercel (every push to `main` redeploys)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Structure
 
-## Expanding the ESLint configuration
+- `src/components/Navbar.jsx` — fixed top navigation with a mobile menu
+- `src/components/Hero.jsx` — landing section
+- `src/components/About.jsx`, `Skills.jsx`, `Projects.jsx` — content lives in arrays at the top of each file
+- `src/components/Contact.jsx` — Formspree contact form
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Development
+
+```bash
+npm install
+npm run dev      # local dev server
+npm run build    # production build into dist/
+npm run lint     # ESLint
+```
+
+## CI/CD
+
+- **CI:** `.github/workflows/ci.yml` runs `npm ci`, `npm run lint` and `npm run build` on every pull request and every push to `main`.
+- **CD:** Vercel's GitHub integration deploys automatically. Each pull request gets a preview URL, and merging to `main` deploys to production.
