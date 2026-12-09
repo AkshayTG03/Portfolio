@@ -1,13 +1,13 @@
 function Hero() {
   return (
-    <section id="hero" style={{
+    <section id="hero" className="hero-bg" style={{
       minHeight: '100vh',
       display: 'flex',
       flexDirection: 'column',
       justifyContent: 'center',
       padding: 'calc(var(--nav-height) + 3rem) 0 4rem',
       maxWidth: '100%',
-      background: 'var(--black)',
+      backgroundColor: 'var(--black)',
       borderBottom: '1px solid var(--border)',
       position: 'relative',
       overflow: 'hidden'
@@ -28,7 +28,8 @@ function Hero() {
         DEV
       </span>
 
-      <div className="hero-inner" style={{ maxWidth: '900px', margin: '0 auto', width: '100%', position: 'relative' }}>
+      <div className="hero-inner hero-grid">
+        <div>
         <p style={{
           fontSize: '0.75rem',
           fontWeight: 700,
@@ -94,6 +95,34 @@ function Hero() {
             Contact Me
           </a>
         </div>
+        </div>
+
+        <aside className="hero-card" aria-label="Currently building">
+          <p className="hero-card-label">
+            <span className="hero-card-dot" />
+            Currently building
+          </p>
+          <h2 style={{ fontSize: '1.5rem', fontWeight: 900, marginBottom: '0.75rem' }}>Wheel Ways</h2>
+          <p style={{ color: 'var(--grey)', fontSize: '0.9rem', lineHeight: 1.8, marginBottom: '1.5rem' }}>
+            A 2D top-down driving game built on a realistic traffic simulation,
+            developed with a team of AI agents I direct.
+          </p>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.4rem', marginBottom: '1.5rem' }}>
+            {['C#', '.NET', 'Godot 4', 'Claude Code'].map(t => (
+              <span key={t} style={{
+                fontSize: '0.7rem',
+                fontWeight: 700,
+                color: 'var(--orange)',
+                border: '1px solid var(--orange)',
+                padding: '0.2rem 0.5rem',
+                letterSpacing: '1px'
+              }}>
+                {t}
+              </span>
+            ))}
+          </div>
+          <a href="#projects" className="hero-card-link">See all projects →</a>
+        </aside>
       </div>
     </section>
   )
