@@ -1,11 +1,12 @@
 import { useState } from 'react'
 
 const links = [
-  { href: '#about', label: 'About' },
-  { href: '#skills', label: 'Skills' },
-  { href: '#ai', label: 'AI' },
-  { href: '#projects', label: 'Projects' },
-  { href: '#contact', label: 'Contact' }
+  { href: '/#about', label: 'About' },
+  { href: '/#experience', label: 'Experience' },
+  { href: '/#skills', label: 'Skills' },
+  { href: '/#ai', label: 'AI' },
+  { href: '/#projects', label: 'Projects' },
+  { href: '/#contact', label: 'Contact' }
 ]
 
 function Navbar() {
@@ -14,7 +15,7 @@ function Navbar() {
   return (
     <header className="navbar">
       <nav className="navbar-inner" aria-label="Main">
-        <a href="#hero" className="navbar-logo" onClick={() => setOpen(false)}>
+        <a href="/#hero" className="navbar-logo" onClick={() => setOpen(false)}>
           AR<span>.</span>
         </a>
 
