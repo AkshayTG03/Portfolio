@@ -39,8 +39,6 @@ function AI() {
           </div>
         ))}
       </div>
-
-      <a href="/wheel-ways/" className="case-link">Read the Wheel Ways case study →</a>
     </section>
   )
 }
