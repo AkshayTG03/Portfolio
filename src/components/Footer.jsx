@@ -5,7 +5,7 @@ function Footer() {
     <footer className="footer">
       <div className="footer-inner">
         <div>
-          <a href="#hero" className="navbar-logo">AR<span>.</span></a>
+          <a href="/#hero" className="navbar-logo">AR<span>.</span></a>
           <p className="footer-text">
             © {new Date().getFullYear()} Akshay Rajasekaran · Adelaide, Australia
           </p>
