@@ -12,6 +12,10 @@ const skillGroups = [
     skills: ['Git', 'Visual Studio', 'PyCharm', 'Unity', 'MATLAB', 'Vite', 'React']
   },
   {
+    category: 'AI & Agents',
+    skills: ['Claude Code', 'Multi-agent orchestration', 'Prompt & context engineering', 'MCP', 'Claude API', 'GitHub Actions CI']
+  },
+  {
     category: 'CS Fundamentals',
     skills: ['Data Structures & Algorithms', 'OOP', 'Computer Programming']
   }
@@ -23,7 +27,7 @@ function Skills() {
       <p className="section-title">What I Work With</p>
       <h2 className="section-heading">Skills</h2>
 
-      <div className="two-col" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '2rem' }}>
+      <div className="skills-grid">
         {skillGroups.map(group => (
           <div key={group.category} style={{
             padding: '1.75rem',

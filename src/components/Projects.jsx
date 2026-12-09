@@ -1,5 +1,25 @@
 const projects = [
   {
+    title: 'Wheel Ways',
+    tech: ['C#', '.NET', 'Godot 4', 'xUnit'],
+    description: 'A 2D top-down driving game built on a realistic traffic simulation. Cars follow and change lanes the way real drivers do, at real sizes in metres, and a run with the same seed plays out exactly the same every time. You earn licences and work up from deliveries to taxis, buses and trucks across a large world of fictional Australian cities that loads as you drive. Built for Mac, Windows and phones.',
+    highlights: ['Realistic traffic simulation', 'Game logic kept separate from Godot', 'Built with AI agents']
+  },
+  {
+    title: 'UPSCWiki',
+    tech: ['Python', 'Web App', 'LLM Pipeline'],
+    description: 'A connected study wiki for UPSC Civil Services aspirants. An AI pipeline turns source books into linked wiki pages.',
+    role: 'I led the redesign of the reading experience, from the landing page to study, practice, flashcards and account pages, including the phone fixes and browser tests.',
+    credit: 'Built with Harish Raju; not launched yet.'
+  },
+  {
+    title: 'DualLink Downloader',
+    tech: ['C++17', 'Dear ImGui', 'libcurl', 'libtorrent'],
+    description: 'Downloads files over Wi-Fi and Ethernet at the same time. It splits each file into 4 MB pieces across both connections, so the faster link does more of the work. Also supports torrents and has a browser extension.',
+    role: 'Mac support, plus reviewing and merging pull requests.',
+    credit: 'Built with Ashwanth Sivanandam and Inesh Murugan.'
+  },
+  {
     title: 'Chess Engine with AI',
     tech: ['Python', 'Pygame'],
     description: 'Single/multiplayer chess engine with complete rule implementation including castling, en passant, and promotion. AI opponent using Minimax with Alpha-Beta pruning at 8-ply depth (~200k positions/sec).',
@@ -25,16 +45,9 @@ function Projects() {
       <p className="section-title">What I've Built</p>
       <h2 className="section-heading">Projects</h2>
 
-      <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
+      <div className="projects-grid">
         {projects.map((project, i) => (
-          <div key={project.title} className="two-col" style={{
-            padding: '2rem',
-            backgroundColor: 'var(--card)',
-            border: '1px solid var(--border)',
-            display: 'grid',
-            gridTemplateColumns: '1fr 2fr',
-            gap: '2rem'
-          }}>
+          <article key={project.title} className="project-card">
             <div>
               <span style={{
                 fontSize: '0.7rem',
@@ -67,7 +80,18 @@ function Projects() {
               <p style={{ color: 'var(--grey)', lineHeight: 1.8, fontSize: '0.9rem', marginBottom: '1rem' }}>
                 {project.description}
               </p>
-              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
+              {project.role && (
+                <p style={{ color: 'var(--white)', lineHeight: 1.8, fontSize: '0.85rem', marginBottom: '0.5rem' }}>
+                  <strong style={{ color: 'var(--orange)', fontWeight: 700 }}>My part: </strong>
+                  {project.role}
+                </p>
+              )}
+              {project.credit && (
+                <p style={{ color: 'var(--grey)', fontSize: '0.8rem', fontStyle: 'italic', marginBottom: '1rem' }}>
+                  {project.credit}
+                </p>
+              )}
+              {project.highlights && <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
                 {project.highlights.map(h => (
                   <span key={h} style={{
                     fontSize: '0.7rem',
@@ -78,9 +102,9 @@ function Projects() {
                     {h}
                   </span>
                 ))}
-              </div>
+              </div>}
             </div>
-          </div>
+          </article>
         ))}
       </div>
     </section>
