@@ -1,3 +1,5 @@
+import SocialLinks from './SocialLinks'
+
 function Hero() {
   return (
     <section id="hero" className="hero-bg" style={{
@@ -94,6 +96,10 @@ function Hero() {
           }}>
             Contact Me
           </a>
+        </div>
+
+        <div style={{ marginTop: '2.5rem' }}>
+          <SocialLinks showLabels />
         </div>
         </div>
 
